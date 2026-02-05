@@ -1,0 +1,7 @@
+{
+  "name": "Absensi Digital 12E Unklab",
+  "description": "Aplikasi daftar hadir digital untuk kelas 12E SMA Unklab dengan fitur QR Code, rekapan, dan ekspor data.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
